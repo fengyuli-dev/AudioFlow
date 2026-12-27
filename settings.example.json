@@ -1,0 +1,22 @@
+{
+  "Mappings": [
+    { "From": "PageDown", "To": "OutputNext", "PassThroughWithModifiers": false },
+    { "From": "PageUp", "To": "OutputPrev", "PassThroughWithModifiers": false }
+  ],
+  "PassThroughWithModifiers": true,
+  "OutputCycle": [],
+  "ShowDeviceToast": true,
+  "LogInterceptedKeys": false,
+  "CarryVolumeAcrossDevices": false,
+  "DeviceVolume": [],
+  "AutoSwitchOutput": true,
+  "AutoSwitchMicrophone": true,
+  "HeadsetOutputId": "",
+  "HeadsetOutputNameContains": "INZONE Buds",
+  "FallbackOutputId": "",
+  "FallbackOutputNameContains": "Speakers",
+  "DefaultMicrophoneId": "",
+  "DefaultMicrophoneNameContains": "Desk Microphone",
+  "HeadsetMicrophoneId": "",
+  "HeadsetMicrophoneNameContains": "INZONE Buds"
+}

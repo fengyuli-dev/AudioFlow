@@ -1,0 +1,23 @@
+# Build outputs
+*.exe
+*.pdb
+*.dll
+*.new.exe
+
+# Local configuration and runtime state (machine-specific device IDs/names)
+settings.json
+preferences.json
+status.json
+activity.log
+verification.json
+*.request
+*.tmp
+*.lnk
+startup-install.log
+
+# Editor / OS noise
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

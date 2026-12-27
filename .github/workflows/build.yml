@@ -1,0 +1,23 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build AudioFlow
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
+      - name: Upload executables
+        uses: actions/upload-artifact@v4
+        with:
+          name: AudioFlow-windows-x64
+          path: |
+            AudioFlow.exe
+            AudioFlow.CommandLine.exe
